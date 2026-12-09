@@ -1,0 +1,18 @@
+# Virtual environment
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database
+*.sqlite3
+
+# Environment variables
+.env
+
+# Git
+.git/
+
+# Collected static files
+staticfiles/
